@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overdraft Loan - Manjra Mahila Urban Co-operative Bank</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+  <!-- Shared App Header -->
+  <div id="app-header"></div>
+
+  <!-- Loan Title Banner (Blue Chart Background Pattern) -->
+  <div class="relative bg-blue-50 py-16 border-b border-slate-200 overflow-hidden" style="background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #7dd3fc 100%);">
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:16px_16px]"></div>
+    <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-3xl md:text-5xl font-extrabold text-black font-heading tracking-tight">Overdraft</h1>
+    </div>
+  </div>
+
+  <!-- Main Body Content -->
+  <main class="flex-grow py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left Side: Loan Image -->
+        <div class="md:col-span-5 flex justify-center">
+          <div class="bg-white p-1 border border-slate-200 rounded shadow-sm">
+            <img src="Images/Loans/l4.webp" alt="Overdraft Loan" class="w-full max-w-[360px] h-auto object-cover rounded">
+          </div>
+        </div>
+
+        <!-- Right Side: Loan Details -->
+        <div class="md:col-span-7">
+          <h2 class="text-3xl font-extrabold text-black font-heading mb-4">
+            Overdraft Loan
+          </h2>
+
+          <p class="text-red-600 font-semibold text-sm md:text-base mb-4">
+            Manjra Mahila Urban Co-Operative Bank Ltd.
+          </p>
+
+          <p class="text-black text-sm md:text-base leading-relaxed">
+            Overdraft is a financial instrument in which the money can still be withdrawn from the current or savings account, even if the account balance goes below zero. It is a type of extension of monetary limit offered by banks and that money is said to be 'overdrawn'. An authorized overdraft limit is assigned for each customer depending on their relationship with the bank. The customer can withdraw money up till the assigned limit. Banks do charge interest rate on the money withdrawn in form of overdraft.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared App Footer -->
+  <div id="app-footer"></div>
+
+  <!-- Content Source & Script Loader -->
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Manjra Mahila Urban Co-operative Bank</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+  <!-- Shared App Header -->
+  <div id="app-header"></div>
+
+  <!-- Aboutus Title Banner (Blue Chart Background Pattern) -->
+  <div class="relative bg-blue-50 py-16 border-b border-slate-200 overflow-hidden" style="background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #7dd3fc 100%);">
+    <!-- Abstract overlay charts -->
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:16px_16px]"></div>
+    <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-black font-heading tracking-tight">Aboutus</h1>
+    </div>
+  </div>
+
+  <!-- Main Body Content -->
+  <main class="flex-grow py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left Side: President Photo & Title -->
+        <div class="md:col-span-4 flex flex-col items-center">
+          <div class="bg-white p-2 border border-slate-300 rounded shadow-sm inline-block">
+            <img src="Images/About/sh.jpg" alt="Smt. Shakuntala Kashinath Beldale - President" class="w-full max-w-[280px] h-auto object-cover rounded">
+          </div>
+          <div class="text-red-600 font-bold text-base text-center mt-3">
+            Smt.Shakuntala Kashinath Beldale
+          </div>
+          <div class="text-black font-bold text-sm text-center mt-1">
+            President
+          </div>
+        </div>
+
+        <!-- Right Side: Bank Description -->
+        <div class="md:col-span-8">
+          <h2 class="text-3xl font-extrabold text-black font-heading mb-4">
+            Our Bank
+          </h2>
+
+          <p class="text-red-600 font-semibold text-sm md:text-base mb-4">
+            Manjra Mahila Urban Co-Operative Bank Ltd.
+          </p>
+
+          <p class="text-black text-sm md:text-base leading-relaxed mb-4">
+            Manjra Mahila Urban Co-operative Bank was established in the year of 1974 Under the Karnataka state co-operative Registration Act 1960. It is licensed under Reserve BankOf India (License No. UBD KAN.1181P) to do the business of Banking. The registered office of theBank is situated at Beldale Complex KEB Road Bidar Karnataka State. The area of the operation of the Bank is Whole Bidar Dist.MMUC Bank is fully computerized and believes in catering to the needs of customers efficiently And Transparency at all times. The Bank provides the Transaction Facility from 10.30AM to 4.30PM.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared App Footer -->
+  <div id="app-footer"></div>
+
+  <!-- Content Source & Script Loader -->
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

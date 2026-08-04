@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Manjra Mahila Urban Co-operative Bank</title>
+  <meta name="description" content="Contact Us page of Manjra Mahila Urban Co-operative Bank Ltd, Bidar.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+  <div id="app-header"></div>
+  <div id="announcement-ticker"></div>
+
+  <!-- Breadcrumb Banner -->
+  <div class="bg-slate-900 text-white py-8 border-b-4 border-amber-500">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-2">
+      <div>
+        <h1 class="text-2xl md:text-3xl font-extrabold font-heading text-white">Contact Us</h1>
+        <p class="text-xs text-amber-400 font-semibold mt-1">Manjra Mahila Urban Co-operative Bank Ltd, Bidar</p>
+      </div>
+      <div class="text-xs text-slate-300 flex items-center gap-2 bg-slate-800/80 px-3 py-1.5 rounded-full border border-slate-700">
+        <a href="index.html" class="hover:text-amber-400"><i class="fas fa-home"></i> Home</a>
+        <span>/</span>
+        <span class="text-amber-400 font-bold">Contact Us</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="flex-grow py-12">
+    <div class="max-w-7xl mx-auto px-4">
+      
+<div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8 md:p-10 max-w-5xl mx-auto">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-5">
+      <span class="bg-amber-100 text-amber-900 font-bold px-3 py-1 text-xs rounded">HEAD OFFICE BIDAR</span>
+      <h2 class="text-2xl font-extrabold font-heading text-slate-900 mt-2 mb-4">Contact Details</h2>
+      
+      <div class="space-y-4 text-sm text-slate-600">
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-full flex items-center justify-center text-lg flex-shrink-0 mt-0.5"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="font-bold text-slate-900">Address</div>
+            <div>Manjra Mahila Urban Co-Operative Bank Ltd, Beldale Complex, K.E.B. Road, Bidar – 585401 (Karnataka)</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-amber-100 text-amber-900 rounded-full flex items-center justify-center text-lg flex-shrink-0"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <div class="font-bold text-slate-900">Phone Numbers</div>
+            <div>08482-228961 / 463875</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-full flex items-center justify-center text-lg flex-shrink-0"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="font-bold text-slate-900">Email Address</div>
+            <div>manager@mmucbank.in</div>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 bg-amber-100 text-amber-900 rounded-full flex items-center justify-center text-lg flex-shrink-0 mt-0.5"><i class="far fa-clock"></i></div>
+          <div>
+            <div class="font-bold text-slate-900">Working Hours</div>
+            <div>Mon – Sat: 10.30 am – 4.30 pm<br><span class="text-xs text-red-600 font-semibold">Sunday or 2nd & 4th Saturday Closed</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="lg:col-span-7 bg-slate-50 p-6 md:p-8 rounded-xl border border-slate-200">
+      <h3 class="text-xl font-bold font-heading text-slate-900 mb-1">Send Us a Message</h3>
+      <p class="text-xs text-slate-500 mb-6">Have an inquiry regarding deposit rates or loan schemes? Fill out the form below.</p>
+      
+      <form id="contact-form" class="space-y-4" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent successfully. We will get back to you shortly.'); this.reset();">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Your Full Name *</label>
+          <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-blue-900">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Phone Number *</label>
+            <input type="tel" required class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-blue-900">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Email Address</label>
+            <input type="email" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-blue-900">
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Subject / Inquiry Type</label>
+          <select class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-blue-900">
+            <option>General Deposit Inquiry</option>
+            <option>Loan Scheme Details</option>
+            <option>NEFT / RTGS Issue</option>
+            <option>Other Feedback</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Message *</label>
+          <textarea required rows="4" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-blue-900"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 rounded-lg text-sm transition-colors shadow">
+          Submit Message
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

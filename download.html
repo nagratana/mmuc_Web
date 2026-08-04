@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download - Manjra Mahila Urban Co-operative Bank</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-black flex flex-col min-h-screen">
+
+  <!-- Shared App Header -->
+  <div id="app-header"></div>
+
+  <!-- Download Title Banner (Blue Chart Background Pattern) -->
+  <div class="relative bg-blue-50 py-16 border-b border-slate-200 overflow-hidden" style="background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #7dd3fc 100%);">
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:16px_16px]"></div>
+    <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-black font-heading tracking-tight">Download</h1>
+    </div>
+  </div>
+
+  <!-- Main Body Content -->
+  <main class="flex-grow py-12">
+    <div class="max-w-5xl mx-auto px-4">
+      
+      <h2 class="text-3xl font-extrabold text-center text-black font-heading mb-8">
+        Download Documents
+      </h2>
+
+      <!-- Download Documents Table -->
+      <div class="overflow-x-auto border border-slate-200 shadow-sm rounded-lg">
+        <table class="w-full text-left text-sm border-collapse bg-white">
+          <thead class="bg-slate-100 border-b border-slate-300 font-bold text-slate-900">
+            <tr>
+              <th class="py-3 px-6 w-24 border-r border-slate-200">Sl No.</th>
+              <th class="py-3 px-6 border-r border-slate-200">Document Name</th>
+              <th class="py-3 px-6 text-center">Document File</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-800">
+            <tr class="hover:bg-slate-50">
+              <td class="py-4 px-6 border-r border-slate-200">01</td>
+              <td class="py-4 px-6 border-r border-slate-200 font-semibold">APPOINTMENT OF SAS</td>
+              <td class="py-4 px-6 text-center">
+                <a href="Images/MMUC1.pdf" target="_blank" download class="inline-flex flex-col items-center justify-center border-2 border-red-500 rounded-lg p-2 w-12 h-14 text-red-600 hover:bg-red-50 transition-colors">
+                  <i class="fas fa-file-pdf text-xl mb-0.5"></i>
+                  <span class="text-[10px] font-bold leading-none">PDF</span>
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Shared App Footer -->
+  <div id="app-footer"></div>
+
+  <!-- Content Source & Script Loader -->
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
