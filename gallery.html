@@ -74,17 +74,32 @@
   </main>
 
   <!-- Lightbox Modal matching Media 2 & 3 -->
-  <div id="gallery-modal" class="fixed inset-0 bg-black/75 z-50 hidden flex items-center justify-center p-4 backdrop-blur-xs">
-    <button id="modal-close" class="absolute top-4 right-6 text-white text-3xl font-bold hover:text-yellow-400 z-50">&times;</button>
+  <div id="gallery-modal" class="fixed inset-0 bg-black/85 z-50 hidden flex flex-col items-center justify-center p-4 backdrop-blur-xs select-none">
+    <button id="modal-close" class="absolute top-4 right-6 text-white text-3xl font-bold hover:text-yellow-400 z-50 focus:outline-none" title="Close">&times;</button>
     
-    <div class="relative flex flex-col md:flex-row items-center gap-4 max-w-5xl w-full">
-      <!-- Main Enlarged Image -->
-      <div class="flex-1 flex justify-center items-center">
-        <img id="modal-main-img" src="" alt="Enlarged view" class="max-h-[80vh] max-w-full rounded shadow-2xl border-2 border-white object-contain">
+    <!-- Floating Zoom Controls -->
+    <div class="absolute top-4 left-6 z-50 flex items-center gap-3 bg-black/70 backdrop-blur-md px-4 py-2 rounded-full border border-white/20 text-white shadow-lg">
+      <button id="zoom-in" class="hover:text-yellow-400 p-1 transition-colors focus:outline-none flex items-center justify-center" title="Zoom In">
+        <i class="fas fa-search-plus text-lg"></i>
+      </button>
+      <span class="text-white/30 text-sm">|</span>
+      <button id="zoom-out" class="hover:text-yellow-400 p-1 transition-colors focus:outline-none flex items-center justify-center" title="Zoom Out">
+        <i class="fas fa-search-minus text-lg"></i>
+      </button>
+      <span class="text-white/30 text-sm">|</span>
+      <button id="zoom-reset" class="hover:text-yellow-400 px-2 py-0.5 text-xs font-semibold rounded bg-white/10 hover:bg-white/20 transition-colors focus:outline-none" title="Reset Zoom">
+        Reset (<span id="zoom-level">100%</span>)
+      </button>
+    </div>
+
+    <div class="relative flex flex-col md:flex-row items-center gap-4 max-w-5xl w-full h-[85vh] justify-center">
+      <!-- Main Enlarged Image Container -->
+      <div id="modal-img-container" class="flex-1 flex justify-center items-center overflow-hidden h-full w-full relative">
+        <img id="modal-main-img" src="" alt="Enlarged view" class="max-h-[80vh] max-w-full rounded shadow-2xl border-2 border-white object-contain transition-transform duration-150 ease-out origin-center">
       </div>
 
-      <!-- Right Thumbnail Strip (matching screenshots 2 & 3) -->
-      <div class="hidden md:flex flex-col gap-2 bg-black/50 p-2 rounded border border-white/20">
+      <!-- Right Thumbnail Strip -->
+      <div class="hidden md:flex flex-col gap-2 bg-black/50 p-2 rounded border border-white/20 z-10">
         <img src="Images/Gallery/11-600x314.jpg" class="modal-thumb w-20 h-12 object-cover rounded cursor-pointer border-2 border-transparent hover:border-yellow-400" data-img="Images/Gallery/11-600x314.jpg">
         <img src="Images/Gallery/22.jpg" class="modal-thumb w-20 h-12 object-cover rounded cursor-pointer border-2 border-transparent hover:border-yellow-400" data-img="Images/Gallery/22.jpg">
         <img src="Images/Gallery/33-600x338.jpg" class="modal-thumb w-20 h-12 object-cover rounded cursor-pointer border-2 border-transparent hover:border-yellow-400" data-img="Images/Gallery/33-600x338.jpg">
